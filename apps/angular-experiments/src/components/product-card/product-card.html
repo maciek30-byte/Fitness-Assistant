@@ -1,0 +1,13 @@
+<div>
+  <h1>{{ product().name }}</h1>
+  <p>{{ product().price }}</p>
+
+  @if (product().imageUrl) {
+    <img [src]="product().imageUrl" alt="product-image" />
+  }
+
+  @if (product().inStock) {
+    <button (click)="addToCart()">Add To Cart</button>
+  }
+  <button (click)="handleProductClick()">Click on me</button>
+</div>

@@ -1,0 +1,14 @@
+@if (productService.error()) {
+  <h1>Error</h1>
+
+}
+
+@if (productService.productsList.length ===0){
+  <p>No products to show </p>
+}
+
+<ul>
+  @for(product of productService.productsList(); track product.id ){
+    <app-product-card (clickEmitter)="onProductClick($event)" [product]="product"/>
+  }
+</ul>

@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Tailwind CSS v4 base styles and design tokens */
+@theme {
+  --color-primary: oklch(0.7 0.15 280);
+  --color-secondary: oklch(0.8 0.1 250);
+  --color-accent: oklch(0.6 0.2 340);
+  
+  --font-family-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+  
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
+  --border-radius-lg: 1rem;
+}
